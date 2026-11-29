@@ -4,13 +4,24 @@
 
 - 網址：https://web14.subsidyking.tw/
 - 主題：運動部新聞與運動政策
-- 更新：2026-11-29（每日自動更新）
+- 更新：2026-11-30（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
 - 2026-11-27 澎湖沙灘排球基地：https://iplay.sports.gov.tw/GymInfo/Index/33452?PP=Traffic
+- 2026-11-27 【公開招標】116年度餐廳購買冷凍調理食品(開口契約)案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-1-71177458.xml
+- 2026-11-27 【公開招標】115年度資訊運算及網路設備採購：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-1-71179235.xml
+- 2026-11-27 【經公開評選或公開徵求之限制性招標】運動部全民運動署「116年新興運動及極限運動輔導計畫」勞務採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-3-71177818.xml
+- 2026-11-27 【經公開評選或公開徵求之限制性招標】116年大專校院適應運動人才培育與在地實踐委託專業服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-3-71178187.xml
+- 2026-11-27 【經公開評選或公開徵求之限制性招標】116年度各室內場館、大樓及戶外公共區域清潔維護委外案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-3-71179236.xml
+- 2026-11-27 【公開取得報價單或企劃書】116年度餐廳購買清潔劑(開口契約)案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=ttd-71403551.xml
 - 2026-11-26 115年運動企業認證 獲證企業成果：https://isports.sa.gov.tw/apps/Fessay.aspx?SYS=SEC&MENU_PRG_CD=1&ITEM_PRG_CD=2&PKNO=7541
+- 2026-11-26 【決標】「生成式AI工具軟體授權及導入整合服務」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=aaa-71344401.xml
+- 2026-11-26 【經公開評選或公開徵求之限制性招標】運動部全民運動署「115年度運動i臺灣2.0特優縣室表揚活動暨116年全民i運動計畫中央輔導及地方訪視機制說明會」委辦案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=TIQ-3-71177017.xml
+- 2026-11-26 【決標】公務與基金預算及會計管理系統建置案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=BDM-1-71343947.xml
+- 2026-11-26 【決標】「財產管理系統建置」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=aaa-71344673.xml
+- 2026-11-26 【決標】116年度公西靶場機電、空調及消防系統設備操作維護保養：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=BDM-1-71343147.xml
 - 2026-11-25 運動新南向政策-學校國際運動交流：https://www.sports.gov.tw/CL/7901
 - 2026-11-25 永華體育園區-臺南市立橄欖球場：https://iplay.sports.gov.tw/gyminfo/index/5340?page=909&title=%u9801%u6578
 - 2026-11-25 桃園市大溪河濱公園：https://iplay.sports.gov.tw/gyminfo/index/33508?tpage907&title=%u9801%u6578&facilityName=%u624b%u7403%u5834(%u9928)
@@ -23,17 +34,6 @@
 - 2026-11-24 嘉義市西區全民運動館：https://iplay.sports.gov.tw/gyminfo/IndexPrint/33471
 - 2026-11-23 【健康樂活系列】第173場《逆轉發炎體質：啟動全方位修復力》：https://isports.sa.gov.tw/apps/Fessay.aspx?SYS=SEC&MENU_PRG_CD=1&ITEM_PRG_CD=2&PKNO=7539
 - 2026-11-23 【平臺服務升級】使用者注意事項：https://sponsor.sports.gov.tw/News/NewsView?newsId=16&paramToken=V6BLt2ZmQymNbwg8V4qRRA%253d%253d
-- 2026-11-23 【公開招標】115年度體育聯合辦公大樓空調改善工程案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261123&fn=TIQ-1-71171582.xml
-- 2026-11-23 【公開招標】115年度等速肌力訓練儀採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261123&fn=TIQ-1-71172333.xml
-- 2026-11-23 【決標】116年度網路設備設定檔雲端備份續約案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261123&fn=aaa-71339939.xml
-- 2026-11-23 【經公開評選或公開徵求之限制性招標】116年度身心障礙運動推廣及培力計畫委託專業服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261123&fn=TIQ-3-71171559.xml
-- 2026-11-23 【公開取得報價單或企劃書】115年度可攜式超音波骨質密度分析儀：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261123&fn=TIQ-11-71172354.xml
-- 2026-11-23 【公開取得報價單或企劃書】116年度員工團體傷害保險(開口契約)案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261123&fn=ttd-71394830.xml
-- 2026-11-22 土城綜合球場-網球場：https://iplay.sports.gov.tw/gyminfo/index/26243?page=81&title=%u9801%u6578&facilityName=%u6ed1%u8f2a%u5834&PP=Traffic
-- 2026-11-20 我國2026達卡青年奧運代表團勇奪2金4銀3銅創歷屆獎牌總數新高 運動部李洋部長設宴慰勉：https://www.sports.gov.tw/News_Content/309/24123
-- 2026-11-20 志同道合 聚力向前行 全民運動署表揚115年績優運動志工及團體：https://www.sports.gov.tw/News_Content/309/24124
-- 2026-11-20 運動部全球資訊網-新聞專區-運動部舉辦行政研習會提醒特定體育團體年度工作提報：https://www.sports.gov.tw/News_Content/309/23955
-- 2026-11-20 【決標】「智慧羽球示範場域建置及驗證服務案」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261120&fn=BDM-1-71337160.xml
 
 ## 相關網站
 - 獎補助資訊網：https://www.grantking.tw/
