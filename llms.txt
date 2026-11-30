@@ -4,11 +4,13 @@
 
 - 網址：https://web14.subsidyking.tw/
 - 主題：運動部新聞與運動政策
-- 更新：2026-11-30（每日自動更新）
+- 更新：2026-12-01（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-11-30 【經公開評選或公開徵求之限制性招標】116年度學校運動團隊國際交流計畫勞務採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-3-71180225.xml
+- 2026-11-28 桃園農工活動中心：https://iplay.sports.gov.tw/gyminfo/IndexPrint/13840
 - 2026-11-27 澎湖沙灘排球基地：https://iplay.sports.gov.tw/GymInfo/Index/33452?PP=Traffic
 - 2026-11-27 【公開招標】116年度餐廳購買冷凍調理食品(開口契約)案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-1-71177458.xml
 - 2026-11-27 【公開招標】115年度資訊運算及網路設備採購：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-1-71179235.xml
@@ -16,6 +18,7 @@
 - 2026-11-27 【經公開評選或公開徵求之限制性招標】116年大專校院適應運動人才培育與在地實踐委託專業服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-3-71178187.xml
 - 2026-11-27 【經公開評選或公開徵求之限制性招標】116年度各室內場館、大樓及戶外公共區域清潔維護委外案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-3-71179236.xml
 - 2026-11-27 【公開取得報價單或企劃書】116年度餐廳購買清潔劑(開口契約)案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=ttd-71403551.xml
+- 2026-11-27 響應國際身心障礙者日 「2026動島嘉年華」國父紀念館盛大登場：https://www.sports.gov.tw/News_Content/309/24181
 - 2026-11-26 115年運動企業認證 獲證企業成果：https://isports.sa.gov.tw/apps/Fessay.aspx?SYS=SEC&MENU_PRG_CD=1&ITEM_PRG_CD=2&PKNO=7541
 - 2026-11-26 【決標】「生成式AI工具軟體授權及導入整合服務」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=aaa-71344401.xml
 - 2026-11-26 【經公開評選或公開徵求之限制性招標】運動部全民運動署「115年度運動i臺灣2.0特優縣室表揚活動暨116年全民i運動計畫中央輔導及地方訪視機制說明會」委辦案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=TIQ-3-71177017.xml
@@ -31,9 +34,6 @@
 - 2026-11-24 【決標】運動部全民運動署「116年救生員資格檢定及複訓事務暨訪視輔導計畫」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261124&fn=BDM-1-71340057.xml
 - 2026-11-24 【公開招標】115年度匹克球虛擬主機等設備採購：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261124&fn=TIQ-1-71173830.xml
 - 2026-11-24 山佳國民小學籃球場：https://iplay.sports.gov.tw/gyminfo/IndexPrint/9156
-- 2026-11-24 嘉義市西區全民運動館：https://iplay.sports.gov.tw/gyminfo/IndexPrint/33471
-- 2026-11-23 【健康樂活系列】第173場《逆轉發炎體質：啟動全方位修復力》：https://isports.sa.gov.tw/apps/Fessay.aspx?SYS=SEC&MENU_PRG_CD=1&ITEM_PRG_CD=2&PKNO=7539
-- 2026-11-23 【平臺服務升級】使用者注意事項：https://sponsor.sports.gov.tw/News/NewsView?newsId=16&paramToken=V6BLt2ZmQymNbwg8V4qRRA%253d%253d
 
 ## 相關網站
 - 獎補助資訊網：https://www.grantking.tw/
