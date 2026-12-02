@@ -4,11 +4,15 @@
 
 - 網址：https://web14.subsidyking.tw/
 - 主題：運動部新聞與運動政策
-- 更新：2026-12-02（每日自動更新）
+- 更新：2026-12-03（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-12-02 動出職場永續競爭力 全民運動署表揚企業聘用運動指導員：https://www.sa.gov.tw/News_Content/362/24067
+- 2026-12-02 補助案名稱：116年補助辦理「遴派教練出國研習」及「遴選教練裁判出國參加國際研習會」：https://www.sports.gov.tw/CL/7922
+- 2026-12-02 【決標】115年體育聯合辦公大樓資訊機房設置案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261202&fn=BDM-1-71348962.xml
+- 2026-12-02 【決標】「115年度運動產業鏈結研討會」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261202&fn=aaa-71350932.xml
 - 2026-12-01 115年無動力飛行運動專業人員資格檢定通過名單：https://isports.sa.gov.tw/apps/News.aspx?SYS=TIS&PKNO=7544
 - 2026-12-01 【媒合服務】12月份運動指導員精選職缺報報：https://isports.sa.gov.tw/apps/Fessay.aspx?SYS=SGM&MENU_PRG_CD=1&ITEM_PRG_CD=&PKNO=7543
 - 2026-12-01 【決標】115年度強化投資運動產業先期作業委託專業服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347046.xml
@@ -30,10 +34,6 @@
 - 2026-11-26 115年運動企業認證 獲證企業成果：https://isports.sa.gov.tw/apps/Fessay.aspx?SYS=SEC&MENU_PRG_CD=1&ITEM_PRG_CD=2&PKNO=7541
 - 2026-11-26 【決標】「生成式AI工具軟體授權及導入整合服務」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=aaa-71344401.xml
 - 2026-11-26 【經公開評選或公開徵求之限制性招標】運動部全民運動署「115年度運動i臺灣2.0特優縣室表揚活動暨116年全民i運動計畫中央輔導及地方訪視機制說明會」委辦案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=TIQ-3-71177017.xml
-- 2026-11-26 【決標】公務與基金預算及會計管理系統建置案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=BDM-1-71343947.xml
-- 2026-11-26 【決標】「財產管理系統建置」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=aaa-71344673.xml
-- 2026-11-26 【決標】116年度公西靶場機電、空調及消防系統設備操作維護保養：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=BDM-1-71343147.xml
-- 2026-11-25 運動新南向政策-學校國際運動交流：https://www.sports.gov.tw/CL/7901
 
 ## 相關網站
 - 獎補助資訊網：https://www.grantking.tw/
